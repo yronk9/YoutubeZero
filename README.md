@@ -8,7 +8,4 @@ A clean, single-file HTML player for watching YouTube videos in a full-viewport 
 - Includes a scroll-triggered slide-up comments drawer (currently placeholder data).
 
 ## How to run
-Open `index.html` in your browser, or run a quick local server:
-
-```bash
-python3 -m http.server 8080
+Run 'python3 youtube_zero.py' from terminal
